@@ -5,3 +5,4 @@ config/*
 !config/yapf
 !config/foot
 !config/waybar
+!config/swhkd
