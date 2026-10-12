@@ -14,3 +14,9 @@ XF86MonBrightnessDown
 
 XF86MonBrightnessUp
     brightnessctl set 5%+
+
+super + shift + s
+    grim -g "$(slurp)" - | wl-copy
+
+super + shift + r
+    pgrep -x wf-recorder && pkill -SIGINT -x wf-recorder || wf-recorder -f "$HOME/Videos/rec-$(date +%Y-%m-%d_%H-%M-%S).mp4"
