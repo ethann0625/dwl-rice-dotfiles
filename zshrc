@@ -9,6 +9,8 @@ alias prg='tmux new-session \; source-file ~/.config/tmux/programming.conf'
 alias sv='source ./venv/bin/activate'
 alias put='poetry run python -m unittest discover -s ./tests'
 alias vim='nvim'
+alias remove-orphans='$HOME/dotfiles/scripts/pacman-remove-orphans.sh'
+alias dwl="dwl -s $HOME/dotfiles/scripts/start-dwl.sh"
 
 # vi keybindings
 bindkey -v
