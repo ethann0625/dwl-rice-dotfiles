@@ -1,0 +1,69 @@
+{
+    "position": "top",
+    "height":50,
+    "margin-top": 5,
+    "margin-bottom": 5,
+    "margin-left": 20,
+    "margin-right": 20,
+
+    "modules-left": [
+        "dwl/tags",
+        "custom/sep",
+        "dwl/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "network",
+        "custom/sep",
+        "pulseaudio",
+        "custom/sep",
+        "backlight",
+        "custom/sep",
+        "battery"
+    ],
+
+    "dwl/tags": {
+        "num-tags": 5,
+        "tag-labels": ["I","II","III","IV","V"]
+    },
+
+    "dwl/window": {
+        "format":" <span color='#91C9D8'>{layout}</span> <span color='#384958'>//</span> {title}",
+        "max-length": 40
+    },
+
+    "clock": {
+"format": "{:%y.%m.%d <span color='#384958'>//</span> <span color='#C6AFE8'>%H:%M</span>}"
+    },
+
+    "network": {
+        "interface": "wlan0",
+        "format-wifi": "\uf1eb  {essid}  <span color='#384958'>//</span> <span color='#4B606D'>{signalStrength}%</span>"
+    },
+
+    "backlight": {
+        "device": "intel_backlight",
+        "format": " {icon} {percent}%  ",
+        "format-icons": ["\udb80\udf35", "\udb80\udf36"]
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}% ",
+        "format-bluetooth": "{icon}  {volume}%",
+        "format-muted": "\uf466  M",
+        "format-icons": {
+            "headphone": "\uf025",
+            "headset": "\uf025",
+            "default": ["\uf026","\uf027","\uf028"]
+        },
+        "scroll-step": 1,
+        "on-click": "pavucontrol"
+    },
+
+    "custom/sep": {
+        "format": "|",
+        "tooltip": false
+    }
+}

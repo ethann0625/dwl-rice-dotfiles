@@ -1,0 +1,66 @@
+@define-color dbg #0B1011;
+@define-color surface #171F23;
+@define-color border1 #252F38;
+@define-color border #384958;
+@define-color muted #4B606D;
+@define-color fg #fcfaf0;
+
+@define-color gr #91B88B;
+@define-color bl #91C9D8;
+@define-color pr #C6AFE8;
+@define-color pi #D995AC;
+
+* {
+    font-family: "Iosevka Nerd Font";
+    font-size: 13px;
+}
+
+window#waybar {
+  min-height: 50px;
+  background-color: transparent;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background-color: @dbg;
+    padding: 3 10px;
+}
+
+#tags button {
+  color: @muted;
+}
+
+#tags button.urgent {
+  border-bottom: 2px solid @pi;
+}
+
+#tags button.output {
+  border-bottom: 2px solid @bl;
+}
+
+#tags button.occupied {
+  color: @fg;
+}
+
+#tags button.focused {
+  color: @gr;
+}
+
+#window {
+  color: @gr;
+}
+
+#clock,
+#tags,
+#network,
+#pulseaudio,
+#battery {
+    padding: 0 8px;
+    color: @gr;
+}
+
+#custom-sep {
+  color: @border;
+}
+

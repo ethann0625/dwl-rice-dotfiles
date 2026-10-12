@@ -7,3 +7,4 @@ if [ ! -f "$WALLPAPER" ]; then
 fi
 
 swaybg -i "$WALLPAPER" -m fill &
+gammastep &

@@ -4,3 +4,4 @@ config/*
 !config/tmux
 !config/yapf
 !config/foot
+!config/waybar
