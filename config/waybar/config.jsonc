@@ -46,7 +46,7 @@
     "backlight": {
         "device": "intel_backlight",
         "format": " {icon} {percent}%  ",
-        "format-icons": ["\udb80\udf35", "\udb80\udf36"]
+        "format-icons": ["\udb80\udf36","\udb80\udf35" ]
     },
 
     "pulseaudio": {

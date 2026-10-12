@@ -7,8 +7,8 @@ require("bufferline").setup({
     },
     highlights = {
         indicator_selected = {
-            fg = "#e584f0",
-            bg = "#13161B", -- match your bufferline background if needed
+            bg = "#0B1011", -- match your bufferline background if needed
+            fg = "#91B88B", 
         },
     },
 })

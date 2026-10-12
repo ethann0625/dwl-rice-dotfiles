@@ -1,42 +1,95 @@
 vim.o.winborder = 'single'
 
-cols = {
-    '#e584f0',
-    '#ff66a3',
-    '#ae75eb',
-    '#b1ed82',
+-- Palette (same values as before, now named so roles are readable)
+local c = {
+  green  = '#91B88B',
+  cyan   = '#91C9D8',
+  purple = '#C6AFE8',
+  pink   = '#D995AC',
+
+  bg      = '#0B1011',
+  panel   = '#171F23',
+  slate_x = '#252F38',
+  slate_d = '#384958',
+  slate   = '#4B606D',
+  fg      = '#fcfaf0',
 }
 
-cols_mono = {
-    '#0a0b0c', -- [1]
-    '#101115', -- [2]
-    '#1d232e', -- [3]
-    '#1f2226', -- [4]
-    '#2A3442', -- [5]
-    '#415066', -- [6]
-    '#4D5e6c', -- [7]
-    '#fafafa', -- [8]
-}
+local function apply()
+  local hl = function(group, opts) vim.api.nvim_set_hl(0, group, opts) end
 
--- Errors 
-vim.api.nvim_set_hl(0, "DiagnosticSignError", { fg = cols[2], bg = "NONE" })
-vim.api.nvim_set_hl(0, "DiagnosticSignWarn", { fg = cols[1], bg = "NONE" })
-vim.api.nvim_set_hl(0, "DiagnosticSignInfo", { fg = cols[4], bg = "NONE" })
-vim.api.nvim_set_hl(0, "DiagnosticSignHint", { fg = cols_mono[7], bg = "NONE" })
+  -- Diagnostics 
+  hl('DiagnosticSignError', { fg = c.pink,   bg = 'NONE' })
+  hl('DiagnosticSignWarn',  { fg = c.purple, bg = 'NONE' })
+  hl('DiagnosticSignInfo',  { fg = c.cyan,   bg = 'NONE' })
+  hl('DiagnosticSignHint',  { fg = c.slate,  bg = 'NONE' })
 
--- float menus
-vim.api.nvim_set_hl(0, 'NormalFloat', { bg = cols_mono[1] })
-vim.api.nvim_set_hl(0, 'FloatBorder', { fg = cols_mono[8], bg = cols_mono[1] })
+  hl('DiagnosticError', { fg = c.pink })
+  hl('DiagnosticWarn',  { fg = c.purple })
+  hl('DiagnosticInfo',  { fg = c.cyan })
+  hl('DiagnosticHint',  { fg = c.slate })
 
--- class, interface, enum names
-vim.api.nvim_set_hl(0, '@lsp.type.class', { fg = cols[4] } )
-vim.api.nvim_set_hl(0, '@lsp.type.interface', { fg = cols[4] })
-vim.api.nvim_set_hl(0, '@lsp.type.enum', { fg = cols[4] })
-vim.api.nvim_set_hl(0, '@lsp.type.enumMember', { fg = cols[4], bold=true })
+  hl('DiagnosticUnderlineError', { undercurl = true, sp = c.pink })
+  hl('DiagnosticUnderlineWarn',  { undercurl = true, sp = c.purple })
+  hl('DiagnosticUnderlineInfo',  { undercurl = true, sp = c.cyan })
+  hl('DiagnosticUnderlineHint',  { undercurl = true, sp = c.slate })
+  hl('DiagnosticUnnecessary',    { fg = c.slate, italic = true })
+  hl('DiagnosticDeprecated',     { strikethrough = true, sp = c.slate })
 
+  -- Float menus
+  hl('NormalFloat', { fg = c.fg,    bg = c.panel })
+  hl('FloatBorder', { fg = c.slate, bg = c.panel })
+  hl('FloatTitle',  { fg = c.fg,    bg = c.panel, bold = true })
 
-vim.api.nvim_set_hl(0, '@lsp.type.modifier', { fg = cols[1] })
+  -- LSP reference highlighting (word under cursor)
+  hl('LspReferenceText',  { bg = c.slate_x })
+  hl('LspReferenceRead',  { bg = c.slate_x })
+  hl('LspReferenceWrite', { bg = c.slate_x, underline = true })
 
--- java-specific
-vim.api.nvim_set_hl(0, '@lsp.type.javaMethodDecl', { fg = cols[4] })
+  -- Semantic tokens, definitions 
+  hl('@lsp.type.function',      { fg = c.purple, bold = true })
+  hl('@lsp.type.method',        { fg = c.purple, bold = true })
+  hl('@lsp.type.macro',         { fg = c.purple, italic = true })
+  hl('@lsp.type.decorator',     { fg = c.purple, italic = true })
+  hl('@lsp.type.annotation',    { fg = c.purple, italic = true })
 
+  hl('@lsp.type.type',          { fg = c.purple })
+  hl('@lsp.type.class',         { fg = c.purple })
+  hl('@lsp.type.struct',        { fg = c.purple })
+  hl('@lsp.type.interface',     { fg = c.purple, italic = true })
+  hl('@lsp.type.enum',          { fg = c.purple })
+  hl('@lsp.type.namespace',     { fg = c.purple })
+  hl('@lsp.type.typeParameter', { fg = c.purple, italic = true })
+
+  -- Values (pink / green) 
+  hl('@lsp.type.enumMember',    { fg = c.pink, bold = true })
+  hl('@lsp.type.number',        { fg = c.pink })
+  hl('@lsp.type.regexp',        { fg = c.pink })
+  hl('@lsp.type.string',        { fg = c.green })
+  hl('@lsp.typemod.variable.readonly', { fg = c.pink })   -- constants
+
+  -- skeleton (cyan) 
+  hl('@lsp.type.keyword',       { fg = c.cyan })
+  hl('@lsp.type.modifier',      { fg = c.cyan, italic = true })  -- public, static, final
+
+  -- plain / quiet 
+  hl('@lsp.type.variable',      { fg = c.fg })
+  hl('@lsp.type.property',      { fg = c.fg })
+  hl('@lsp.type.parameter',     { fg = c.fg, italic = true })
+  hl('@lsp.type.operator',      { fg = c.slate })
+  hl('@lsp.type.comment',       { fg = c.slate, italic = true })
+
+  -- Modifiers
+  hl('@lsp.mod.deprecated',     { strikethrough = true })
+
+  -- Java-specific 
+  hl('@lsp.type.javaMethodDecl', { fg = c.purple, bold = true })
+end
+
+apply()
+
+-- Re-apply if the colorscheme is reloaded, since :colorscheme clears highlights
+vim.api.nvim_create_autocmd('ColorScheme', {
+  group = vim.api.nvim_create_augroup('SemanticHighlights', { clear = true }),
+  callback = apply,
+})

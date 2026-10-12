@@ -27,7 +27,7 @@ call plug#end()
 " lightline
 set laststatus=2
 let g:lightline = {
-  \ 'colorscheme' : 'customscheme',
+  \ 'colorscheme' : 'custom_lightline_theme',
   \ }
 
 let g:lightline.enable = {
@@ -55,9 +55,9 @@ set foldmethod=manual
 set list
 set listchars=space:·
 
-colorscheme colourscheme
+colorscheme colourscheme-2
 
-let &t_8f = "\<Esc>[38;2;%lu;%lu;%lum"
+let &t_8f = "\<Esc>[38;2;%lu;%luc;%lum"
 let &t_8b = "\<Esc>[48;2;%lu;%lu;%lum"
 
 
@@ -77,8 +77,8 @@ autocmd FileType javascript,typescript,html,htmldjango,css,nix setlocal tabstop=
 "augroup END
 " vimtex
 let g:tex_flavor='latex'
-"let g:vimtex_view_method = 'open -a /Applications/Skim.app -g'
-let g:vimtex_view_method = 'skim'
+"let g:vimtex_view_method = 'openra -a /Applications/Skim.app -g'
+let g:vimtex_view_method = 'zathu'
 let g:vimtex_ui_method = {
     \ 'confirm': 'vim',
     \ 'input': 'vim',
