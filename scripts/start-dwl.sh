@@ -9,6 +9,7 @@ fi
 waybar &
 swaybg -i "$WALLPAPER" -m fill &
 gammastep &
+mako &
 
 swhks &
 pkexec swhkd -c "$HOME/.config/swhkd/swhkdrc" 
