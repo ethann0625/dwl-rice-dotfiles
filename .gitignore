@@ -6,3 +6,4 @@ config/*
 !config/foot
 !config/waybar
 !config/swhkd
+!config/wofi

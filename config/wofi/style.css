@@ -1,0 +1,108 @@
+/* Palette */
+@define-color bg0      #0B1011;
+@define-color bg1      #171F23;
+@define-color bg2      #252F38;
+@define-color bg3      #384958;
+@define-color muted    #4B606D;
+
+@define-color green    #91B88B;
+@define-color cyan     #91C9D8;
+@define-color purple   #C6AFE8;
+@define-color red      #D995AC;
+@define-color fg       #fcfaf0;
+
+* {
+    font-family: "Iosevka Nerd Font", "Iosevka NF", monospace;
+    font-size: 15px;
+    outline: none;
+    border-radius: 0px;
+}
+
+window {
+    margin: 0px;
+    background-color: @bg0;
+    border: 2px solid @bg2;
+}
+
+#outer-box {
+    margin: 0px;
+    padding: 14px;
+    background-color: transparent;
+}
+
+/* Search bar */
+#input {
+    margin: 0px 0px 12px 0px;
+    padding: 10px 14px;
+    background-color: @bg0;
+    color: @fg;
+    border: 2px solid @bg2;
+    box-shadow: none;
+    caret-color: @purple;
+}
+
+#input:focus {
+    border-color: @purple;
+}
+
+#input image {
+    color: @muted;
+}
+
+/* Results */
+#scroll {
+    margin: 0px;
+    background-color: transparent;
+}
+
+#inner-box {
+    margin: 0px;
+    background-color: transparent;
+}
+
+#entry {
+    padding: 8px 12px;
+    margin: 2px 0px;
+    background-color: transparent;
+    border: 2px solid transparent;
+}
+
+#entry:hover {
+    background-color: @bg1;
+}
+
+#entry:selected {
+    background-color: @bg1;
+    border-left: 2px solid @green;
+}
+
+#entry image {
+    margin-right: 10px;
+}
+
+#text {
+    color: @fg;
+}
+
+#text:selected {
+    color: @green;
+    font-weight: bold;
+}
+
+/* Markup/secondary text and extra modes */
+#entry:selected #text {
+    color: @green;
+}
+
+#unselected {
+    color: @muted;
+}
+
+#img {
+    margin-right: 10px;
+}
+
+/* Error/empty states */
+#text.error {
+    color: @red;
+}

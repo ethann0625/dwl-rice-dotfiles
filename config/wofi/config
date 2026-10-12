@@ -1,0 +1,16 @@
+mode=drun
+width=560
+height=420
+location=center
+prompt=  Search
+columns=1
+orientation=vertical
+halign=fill
+content_halign=fill
+insensitive=true
+allow_markup=true
+no_actions=true
+hide_scroll=true
+filter_rate=100
+gtk_dark=true
+term=foot
