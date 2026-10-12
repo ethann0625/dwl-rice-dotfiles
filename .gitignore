@@ -3,3 +3,4 @@ config/*
 !config/nvim
 !config/tmux
 !config/yapf
+!config/foot
