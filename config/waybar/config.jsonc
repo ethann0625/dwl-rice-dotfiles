@@ -40,7 +40,7 @@
 
     "network": {
         "interface": "wlan0",
-        "format-wifi": "\uf1eb  {essid}  <span color='#384958'>//</span> <span color='#4B606D'>{signalStrength}%</span>"
+        "format-wifi": "\uf1eb  {essid}  <span color='#384958'>//</span> {signalStrength}%"
     },
 
     "backlight": {
@@ -52,14 +52,36 @@
     "pulseaudio": {
         "format": "{icon}  {volume}% ",
         "format-bluetooth": "{icon}  {volume}%",
-        "format-muted": "\uf466  M",
+        "format-muted": " \uf466  M ",
         "format-icons": {
             "headphone": "\uf025",
             "headset": "\uf025",
             "default": ["\uf026","\uf027","\uf028"]
         },
         "scroll-step": 1,
-        "on-click": "pavucontrol"
+        "on-click": "pwvucontrol"
+    },
+
+    "battery": {
+        "bat": "BAT0",
+        "interval": 60,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "events": {
+            "on-discharging-warning": "notify-send -u normal 'Low Battery'",
+            "on-discharging-critical": "notify-send -u critical 'Very Low Battery'",
+            "on-charging-100": "notify-send -u normal 'Battery Full!'",
+            "on-discharging": "notify-send -u normal 'Power Switch' Discharging",
+            "on-charging": "notify-send -u normal 'Power Switch' Charging'"
+        },
+        "format": "{icon}  {capacity}%",
+        "format-icons": {
+            "default": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+            "charging": "\udb85\udc0b"
+        },
+        "max-length": 25
     },
 
     "custom/sep": {

@@ -6,5 +6,11 @@ if [ ! -f "$WALLPAPER" ]; then
     exit 1
 fi
 
+waybar &
 swaybg -i "$WALLPAPER" -m fill &
 gammastep &
+
+swhks &
+pkexec swhkd -c "$HOME/.config/swhkd/swhkdrc" 
+
+wait

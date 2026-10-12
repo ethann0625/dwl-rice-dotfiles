@@ -53,14 +53,22 @@ window#waybar {
 
 #clock,
 #tags,
-#network,
-#pulseaudio,
+#network {
+  padding: 0 8px;
+  color: @gr;
+}
+
 #battery {
-    padding: 0 8px;
-    color: @gr;
+  padding: 0 8px;
+  color: @pr
+}
+#pulseaudio {
+  padding: 0 8px;
+  color: @bl
 }
 
 #custom-sep {
+  padding: 0 8px;
   color: @border;
 }
 

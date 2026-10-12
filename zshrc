@@ -31,7 +31,6 @@ export PATH="$JAVA_HOME/bin:$PATH"
 
 # openjdk include path
 export CPPFLAGS="-I/usr/local/opt/openjdk/include"
-neofetch
 
 # Created by `pipx` on 2026-04-28 21:21:19
 export PATH="$PATH:/Users/ethan/.local/bin"
@@ -40,3 +39,9 @@ export PYENV_ROOT="$HOME/.pyenv"
 #eval "$(pyenv init - zsh)"
 
 export PATH="/Library/TeX/texbin:$PATH"
+
+export EDITOR="/usr/bin/nvim"
+export VISUAL="/usr/bin/nvim"
+export SUDO_EDITOR="/usr/bin/nvim"
+
+neofetch
