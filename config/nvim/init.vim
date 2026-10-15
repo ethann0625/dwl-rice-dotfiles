@@ -78,7 +78,7 @@ autocmd FileType javascript,typescript,html,htmldjango,css,nix setlocal tabstop=
 " vimtex
 let g:tex_flavor='latex'
 "let g:vimtex_view_method = 'openra -a /Applications/Skim.app -g'
-let g:vimtex_view_method = 'zathu'
+let g:vimtex_view_method = 'zathura'
 let g:vimtex_ui_method = {
     \ 'confirm': 'vim',
     \ 'input': 'vim',

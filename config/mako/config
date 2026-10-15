@@ -37,21 +37,21 @@ markup=1
 actions=1
 
 [urgency=low]
-border-color=#4B606D
+border-color=#252F38
 text-color=#4B606D
 default-timeout=3000
 
 [urgency=normal]
-border-color=#4B606D
+border-color=#252F38
 format=<span foreground="#91B88B"><b>%s</b></span>\n%b
 
 [urgency=high]
-border-color=#4B606D
+border-color=#252F38
 format=<span foreground="#D995AC"><b>%s</b></span>\n%b
 default-timeout=0
 
 [category=osd]
-border-color=#4B606D
+border-color=#252F38
 format=<span foreground="#91C9D8"><b>%s</b></span>\n%b
 progress-color=over #384958
 default-timeout=1500

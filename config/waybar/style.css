@@ -49,6 +49,7 @@ window#waybar {
 
 #window {
   color: @gr;
+  min-width: 300px;
 }
 
 #clock,

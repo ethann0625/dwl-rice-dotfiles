@@ -1,7 +1,7 @@
 # prompt
 #export PS1=$'%{\e[1;91m%}[%{\e[1;93m%}%n%{\e[1;91m%}] %{\e[34m%}%~%{\e[1;91m%} ::%{\e[95m%}~>%{\e[0m%} '
 autoload -U colors && colors
-PS1="%B%F{red}[%F{yellow}%n%F{red}]%f %F{blue}%~%F{red} ::%F{magenta}~>%f%b "
+PS1="%B%F{red}[%F{blue}%n%F{red}]%f %F{magenta}%~%F{red} ::%F{blue}~>%f%b "
 
 # aliases
 alias ls='ls --color=auto'
@@ -9,8 +9,8 @@ alias prg='tmux new-session \; source-file ~/.config/tmux/programming.conf'
 alias sv='source ./venv/bin/activate'
 alias put='poetry run python -m unittest discover -s ./tests'
 alias vim='nvim'
-alias remove-orphans='$HOME/dotfiles/scripts/pacman-remove-orphans.sh'
-alias dwl="dwl -s $HOME/dotfiles/scripts/start-dwl.sh"
+alias remove-orphans='$HOME/.dotfiles/scripts/pacman-remove-orphans.sh'
+alias dwl="dwl -s $HOME/.dotfiles/scripts/start-dwl.sh"
 
 # vi keybindings
 bindkey -v

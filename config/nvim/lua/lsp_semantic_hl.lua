@@ -42,9 +42,9 @@ local function apply()
   hl('FloatTitle',  { fg = c.fg,    bg = c.panel, bold = true })
 
   -- LSP reference highlighting (word under cursor)
-  hl('LspReferenceText',  { bg = c.slate_x })
-  hl('LspReferenceRead',  { bg = c.slate_x })
-  hl('LspReferenceWrite', { bg = c.slate_x, underline = true })
+--  hl('LspReferenceText',  { bg = c.slate_x })
+--  hl('LspReferenceRead',  { bg = c.slate_x })
+--  hl('LspReferenceWrite', { bg = c.slate_x, underline = true })
 
   -- Semantic tokens, definitions 
   hl('@lsp.type.function',      { fg = c.purple, bold = true })

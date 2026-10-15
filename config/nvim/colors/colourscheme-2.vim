@@ -1,4 +1,4 @@
-" colourscheme.vim
+" colourscheme-2.vim
 
 hi clear
 if exists("syntax_on")
@@ -28,6 +28,11 @@ function! s:hi(group, fg, bg, attr)
         \ . ' cterm=' . (a:attr ==# 'undercurl' ? 'underline' : a:attr)
   execute l:cmd
 endfunction
+
+call s:hi('Cursor',   s:bg, s:fg, 'NONE')
+call s:hi('lCursor',  s:bg, s:fg, 'NONE')
+call s:hi('CursorIM', s:bg, s:fg, 'NONE')
+call s:hi('TermCursor', s:bg, s:fg, 'NONE')
 
 call s:hi('Normal',       s:fg, s:bg, 'NONE')
 hi Normal ctermbg=NONE

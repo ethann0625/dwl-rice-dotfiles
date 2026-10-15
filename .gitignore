@@ -8,3 +8,4 @@ config/*
 !config/swhkd
 !config/wofi
 !config/mako
+!config/hypr

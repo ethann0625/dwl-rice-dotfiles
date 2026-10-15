@@ -31,7 +31,8 @@
 
     "dwl/window": {
         "format":" <span color='#91C9D8'>{layout}</span> <span color='#384958'>//</span> {title}",
-        "max-length": 40
+        "max-length": 40,
+        "expand": true
     },
 
     "clock": {
