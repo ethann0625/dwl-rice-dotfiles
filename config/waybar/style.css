@@ -47,6 +47,10 @@ window#waybar {
   color: @gr;
 }
 
+#backlight {
+  color: @pi
+}
+
 #window {
   color: @gr;
   min-width: 300px;
