@@ -47,30 +47,31 @@ local function apply()
 --  hl('LspReferenceWrite', { bg = c.slate_x, underline = true })
 
   -- Semantic tokens, definitions 
-  hl('@lsp.type.function',      { fg = c.purple, bold = true })
-  hl('@lsp.type.method',        { fg = c.purple, bold = true })
+  hl('@lsp.type.function',      { fg = c.fg, bold = true })
+  hl('@lsp.type.method',        { fg = c.fg, bold = true })
   hl('@lsp.type.macro',         { fg = c.purple, italic = true })
   hl('@lsp.type.decorator',     { fg = c.purple, italic = true })
   hl('@lsp.type.annotation',    { fg = c.purple, italic = true })
 
-  hl('@lsp.type.type',          { fg = c.purple })
-  hl('@lsp.type.class',         { fg = c.purple })
-  hl('@lsp.type.struct',        { fg = c.purple })
-  hl('@lsp.type.interface',     { fg = c.purple, italic = true })
-  hl('@lsp.type.enum',          { fg = c.purple })
-  hl('@lsp.type.namespace',     { fg = c.purple })
-  hl('@lsp.type.typeParameter', { fg = c.purple, italic = true })
+  hl('@lsp.type.type',          { fg = c.cyan, bold = true })
+  hl('@lsp.type.class',         { fg = c.green, bold = true })
+  hl('@lsp.type.struct',        { fg = c.green, bold = true })
+  hl('@lsp.type.interface',     { fg = c.green, bold = true, italic = true })
+  hl('@lsp.type.enum',          { fg = c.green, bold = true })
+  hl('@lsp.type.namespace',     { fg = c.green })
+  hl('@lsp.type.typeParameter', { fg = c.cyan, italic = true })
 
-  -- Values (pink / green) 
-  hl('@lsp.type.enumMember',    { fg = c.pink, bold = true })
-  hl('@lsp.type.number',        { fg = c.pink })
+  -- Values (cyan / green) 
+  hl('@lsp.type.enumMember',    { fg = c.cyan, bold = true })
+  hl('@lsp.type.number',        { fg = c.cyan })
+  hl('@lsp.type.boolean',       { fg = c.cyan, bold = true })
   hl('@lsp.type.regexp',        { fg = c.pink })
   hl('@lsp.type.string',        { fg = c.green })
-  hl('@lsp.typemod.variable.readonly', { fg = c.pink })   -- constants
+  hl('@lsp.typemod.variable.readonly', { fg = c.cyan })   -- constants
 
-  -- skeleton (cyan) 
-  hl('@lsp.type.keyword',       { fg = c.cyan })
-  hl('@lsp.type.modifier',      { fg = c.cyan, italic = true })  -- public, static, final
+  -- skeleton (purple) 
+  hl('@lsp.type.keyword',       { fg = c.purple })
+  hl('@lsp.type.modifier',      { fg = c.purple, italic = true })  -- public, static, final
 
   -- plain / quiet 
   hl('@lsp.type.variable',      { fg = c.fg })
@@ -83,7 +84,7 @@ local function apply()
   hl('@lsp.mod.deprecated',     { strikethrough = true })
 
   -- Java-specific 
-  hl('@lsp.type.javaMethodDecl', { fg = c.purple, bold = true })
+  hl('@lsp.type.javaMethodDecl', { fg = c.fg, bold = true })
 end
 
 apply()
