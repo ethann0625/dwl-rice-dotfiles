@@ -66,7 +66,8 @@ call s:hi('Macro',        s:purple, 'NONE', 'italic')
 call s:hi('PreCondit',    s:purple, 'NONE', 'NONE')
 
 " Functions: green
-call s:hi('Function',     s:fg, 'NONE', 'bold')
+call s:hi('Function',     s:green, 'NONE', 'bold')
+call s:hi('Identifier',   s:green,    'NONE', 'NONE')
 
 " Classes / structures: green, bold/italic
 call s:hi('Structure',    s:green, 'NONE', 'bold')
@@ -86,7 +87,6 @@ call s:hi('SpecialChar',  s:pink,  'NONE', 'NONE')
 call s:hi('Special',      s:pink,  'NONE', 'NONE')
 
 " Operators, delimiters, comments: grey
-call s:hi('Identifier',   s:fg,    'NONE', 'NONE')
 call s:hi('Operator',     s:slate, 'NONE', 'NONE')
 call s:hi('Delimiter',    s:slate, 'NONE', 'NONE')
 call s:hi('Comment',      s:slate, 'NONE', 'italic')

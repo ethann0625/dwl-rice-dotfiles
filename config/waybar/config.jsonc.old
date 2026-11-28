@@ -1,0 +1,107 @@
+{
+    "position": "top",
+    "height":50,
+    "margin-top": 5,
+    "margin-bottom": 5,
+    "margin-left": 20,
+    "margin-right": 20,
+
+    "modules-left": [
+        "dwl/tags",
+        "custom/sep",
+        "dwl/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "network",
+        "custom/sep",
+        "pulseaudio",
+        "custom/sep",
+        "backlight",
+        "custom/sep",
+        "battery"
+    ],
+
+    "dwl/tags": {
+        "num-tags": 5,
+        "tag-labels": ["I","II","III","IV","V"]
+    },
+
+    "dwl/window": {
+        "format":" <span color='#91C9D8'>{layout}</span> <span color='#384958'>//</span> {title}",
+        "max-length": 40,
+        "expand": true
+    },
+
+    "clock": {
+        "format": "{:%y.%m.%d <span color='#384958'>//</span> <span color='#C6AFE8'>%H:%M</span>}",
+        "tooltip": true,
+        "tooltip-format":"{:%A, %B %d, %Y}",
+        "justify": "center"
+    },
+
+    "network": {
+        "interface": "wlan0",
+        "format-wifi": "\uf1eb  {essid}  <span color='#384958'>//</span> {signalStrength}%",
+        "justify": "center",
+        "expand": true
+    },
+
+    "backlight": {
+//        "device": "intel_backlight",
+        "device": "gmux_backlight",
+        "format": " {icon_exp} {percent_exp}%  ",
+        "format-icons": ["\udb80\udf36","\udb80\udf35" ],
+        "justify": "center",
+        "expand": true
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}% ",
+        "format-bluetooth": "{icon}  {volume}%",
+        "format-muted": " \uf466  M <span color='#384958'>// {volume}</span> ",
+        "format-icons": {
+            "headphone": "\uf025",
+            "headset": "\uf025",
+            "default": ["\uf026","\uf027","\uf028"]
+        },
+        "scroll-step": 1,
+        "on-click": "pwvucontrol",
+        "justify": "center",
+        "expand": true
+    },
+
+    "battery": {
+        "bat": "BAT0",
+        "interval": 60,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "events": {
+            "on-discharging-warning": "notify-send -u normal 'Low Battery'",
+            "on-discharging-critical": "notify-send -u critical 'Very Low Battery'",
+            "on-charging-100": "notify-send -u normal 'Battery Full!'",
+            "on-discharging": "notify-send -u normal 'Power Switch' Discharging",
+            "on-charging": "notify-send -u normal 'Power Switch' Charging'"
+        },
+        "format": "{icon}  {capacity}%",
+        "format-icons": {
+            "default": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+            "charging": "\udb85\udc0b"
+        },
+        "max-length": 25,
+
+        "justify": "center",
+        "expand": true
+    },
+
+    "custom/sep": {
+        "format": "|",
+        "tooltip": false,
+
+    "expand": true
+    }
+}

@@ -4,6 +4,7 @@ height=420
 location=center
 prompt=  Search
 columns=1
+lines=4
 orientation=vertical
 halign=fill
 content_halign=fill

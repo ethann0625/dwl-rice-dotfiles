@@ -27,6 +27,7 @@ window#waybar {
     padding: 3 10px;
 }
 
+
 #tags button {
   color: @muted;
 }
@@ -35,9 +36,11 @@ window#waybar {
   border-bottom: 2px solid @pi;
 }
 
+/*
 #tags button.output {
   border-bottom: 2px solid @bl;
 }
+*/
 
 #tags button.occupied {
   color: @fg;
@@ -59,17 +62,33 @@ window#waybar {
 #clock,
 #tags,
 #network {
-  padding: 0 8px;
   color: @gr;
 }
 
 #battery {
-  padding: 0 8px;
   color: @pr
 }
 #pulseaudio {
-  padding: 0 8px;
   color: @bl
+}
+
+#network {
+  min-width: 195px;
+}
+
+#battery,
+#backlight,
+#pulseaudio {
+  min-width:60px;
+}
+
+#clock,
+#tags,
+#network,
+#battery,
+#pulseaudio,
+#backlight {
+  padding: 0 8px;
 }
 
 #custom-sep {

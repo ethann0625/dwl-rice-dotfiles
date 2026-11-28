@@ -22,6 +22,7 @@ Plug 'rafamadriz/friendly-snippets'
 Plug 'stevearc/conform.nvim'
 Plug 'akinsho/bufferline.nvim'
 Plug 'gregsexton/MatchTag'
+Plug 'lambdalisue/vim-fern'
 call plug#end()
 
 " lightline

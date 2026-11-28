@@ -19,6 +19,7 @@ require("conform").setup({
         markdown = { "prettier" },
         graphql = { "prettier" },
         svg = { "prettier" },
+        rust = { "rustfmt", lsp_format = "fallback" },
     },
 
     formatters = {

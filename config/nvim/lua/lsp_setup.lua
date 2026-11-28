@@ -152,11 +152,10 @@ vim.lsp.config("ltex", {
         "xhtml",
         "mail",
         "text",
-        "latex",
     },
     settings = {
         ltex = {
-            language = "en-us",
+            language = "en-ca",
             dictionary = {
                 ["sk-SK"] = { "vzorák" },
             },
