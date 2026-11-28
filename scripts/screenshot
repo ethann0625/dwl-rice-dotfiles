@@ -1,0 +1,3 @@
+#!/bin/sh
+grim -g "$(slurp)" - | wl-copy
+notify-send "Screenshot" "Copied Screenshot to clipboard" -i media-playback-stop

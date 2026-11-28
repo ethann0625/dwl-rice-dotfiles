@@ -1,0 +1,8 @@
+#!/bin/sh
+if pgrep -x wf-recorder >/dev/null; then
+    pkill -SIGINT -x wf-recorder
+    notify-send "Screen Recording" "Recording stopped" -i media-playback-stop
+else
+    notify-send "Screen Recording" "Recording started" -i media-record
+    wf-recorder -f "$HOME/Videos/rec-$(date +%Y-%m-%d_%H-%M-%S).mp4"
+fi

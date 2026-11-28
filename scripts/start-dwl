@@ -6,7 +6,7 @@ if [ ! -f "$WALLPAPER" ]; then
     exit 1
 fi
 
-brightnessctl set 25%
+brightnessctl set -d gmux_backlight 25%
 
 waybar &
 swaybg -i "$WALLPAPER" -m fill &
@@ -17,8 +17,5 @@ swayidle \
     timeout 185 'wlopm --off \*' \
     resume 'wlopm --on \*' \
     before-sleep 'hyprlock' &
-
-swhks &
-pkexec swhkd -c "$HOME/.config/swhkd/swhkdrc" 
 
 wait

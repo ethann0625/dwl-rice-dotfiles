@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ $# -eq 0 ]]; then
+    echo "Usage: $0 <source.asm>"
+    exit 1
+fi
+
+SRC="${1}"
+BUILD_DIR="build"
+NAME="$(basename "$SRC" .S.m4)"
+
+mkdir -p "$BUILD_DIR"
+
+# Preprocess with m4
+m4 "$SRC" > "$BUILD_DIR/$NAME.s"
+
+# Assemble for AArch64
+aarch64-linux-gnu-gcc \
+    -o "$BUILD_DIR/$NAME.o" \
+    "$BUILD_DIR/$NAME.s"
+
+echo "Built: $BUILD_DIR/$NAME"
