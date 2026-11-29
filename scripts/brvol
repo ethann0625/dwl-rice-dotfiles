@@ -1,0 +1,22 @@
+#!/bin/bash
+# This script isn't used in the dwl keybindings yet!!!
+if [[ "$1" == "-bru" ]]; then
+    PERCENT=$(brightnessctl -d gmux_backlight set 5%+ -e 2.718 | grep -oE '[0-9]+%')
+    echo "increase"
+elif [[ "$1" == "-brd" ]]; then
+    PERCENT=$(brightnessctl -d gmux_backlight set 5%- -e 2.718 | grep -oE '[0-9]+%')
+    echo "decrease"
+# TODO: Add volume changes
+else
+    echo "Usage: <TODO>"
+    exit 1
+fi
+
+
+notify-send \
+    -t 650 \
+    -c "osd" \
+    -a "brightness" \
+    -h string:x-canonical-private-synchronous:brightness \
+    -h int:value:"$PERCENT" \
+    "Brightness" "$PERCENT"

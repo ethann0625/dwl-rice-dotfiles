@@ -52,10 +52,13 @@ default-timeout=0
 
 [category=osd]
 border-color=#252F38
-format=<span foreground="#91C9D8"><b>%s</b></span>\n%b
+format=<span foreground="#91C9D8"><b>%s</b></span>%b
 progress-color=over #384958
 default-timeout=1500
 group-by=category
+anchor=center
+width=280
+height=280
 
 [mode=do-not-disturb]
 invisible=1

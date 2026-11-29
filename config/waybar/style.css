@@ -73,7 +73,7 @@ window#waybar {
 }
 
 #network {
-  min-width: 195px;
+  min-width: 100px;
 }
 
 #battery,

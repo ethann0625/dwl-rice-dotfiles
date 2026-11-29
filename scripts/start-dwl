@@ -6,8 +6,6 @@ if [ ! -f "$WALLPAPER" ]; then
     exit 1
 fi
 
-brightnessctl set -d gmux_backlight 25%
-
 waybar &
 swaybg -i "$WALLPAPER" -m fill &
 gammastep &

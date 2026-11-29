@@ -15,13 +15,15 @@
         "clock"
     ],
     "modules-right": [
+        "custom/sep",
         "network",
         "custom/sep",
         "pulseaudio",
         "custom/sep",
         "backlight",
         "custom/sep",
-        "battery"
+        "battery",
+        "custom/sep"
     ],
 
     "dwl/tags": {
@@ -53,7 +55,7 @@
     "backlight": {
 //        "device": "intel_backlight",
         "device": "gmux_backlight",
-        "format": "{icon}  {percent:>3}%",
+        "format": "{icon}  {percent_exp:>3}%",
         "format-icons": ["\udb80\udf36","\udb80\udf35" ]
     },
 
