@@ -12,8 +12,8 @@
 font=Iosevka Nerd Font 11
 background-color=#0B1011
 text-color=#fcfaf0
-border-color=#252F38
-progress-color=over #252F38
+border-color=#171F23
+progress-color=over #171F23
 
 border-size=2
 border-radius=0
@@ -37,28 +37,37 @@ markup=1
 actions=1
 
 [urgency=low]
-border-color=#252F38
+border-color=#171F23
 text-color=#4B606D
 default-timeout=3000
 
 [urgency=normal]
-border-color=#252F38
+border-color=#171F23
 format=<span foreground="#91B88B"><b>%s</b></span>\n%b
 
 [urgency=high]
-border-color=#252F38
+border-color=#171F23
 format=<span foreground="#D995AC"><b>%s</b></span>\n%b
 default-timeout=0
 
 [category=osd]
-border-color=#252F38
-format=<span foreground="#91C9D8"><b>%s</b></span>%b
-progress-color=over #384958
+border-color=#171F23
+text-color=#FCFAF0
+progress-color=over #0b1011
+border-size=1
+
+width=120
+height=120
+padding=30
+margin=10
+
+anchor=center
+icons=0
+text-alignment=center
+format=<b>%s</b>\n\n%b
+
 default-timeout=1500
 group-by=category
-anchor=center
-width=280
-height=280
 
 [mode=do-not-disturb]
 invisible=1

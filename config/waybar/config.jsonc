@@ -47,16 +47,17 @@
     "network": {
         "interface": "wlan0",
         "format-wifi": "\uf1eb  {essid}  <span color='#384958'>//</span> {signalStrength:>3}%",
-        "min-length": 30,
-        "max-length": 30,
+        "min-length": 25,
+        "max-length": 25,
         "align": 0.5
     },
 
     "backlight": {
 //        "device": "intel_backlight",
         "device": "gmux_backlight",
-        "format": "{icon}  {percent_exp:>3}%",
-        "format-icons": ["\udb80\udf36","\udb80\udf35" ]
+        "format": "{icon}  {percent_exp}%",
+        "format-icons": ["\uf522"]
+//        "format-icons": ["\udb80\udf36","\udb80\udf35" ]
     },
 
     "pulseaudio": {
