@@ -50,10 +50,6 @@ window#waybar {
   color: @gr;
 }
 
-#backlight {
-  color: @pi
-}
-
 #window {
   color: @gr;
   min-width: 300px;
@@ -71,6 +67,10 @@ window#waybar {
 #pulseaudio {
   color: @bl
 }
+#backlight {
+  color: @pi
+}
+
 
 #network {
   min-width: 100px;
@@ -91,7 +91,8 @@ window#waybar {
   padding: 0 8px;
 }
 
-#custom-sep {
+#custom-sep, 
+#custom-spacer {
   padding: 0 8px;
   color: @border;
 }

@@ -25,7 +25,7 @@ notify_osd() {
 
     notify-send \
         -t 650 \
-        -c "osd" \
+        -c "brvol" \
         -a "$title" \
         -h "string:x-canonical-private-synchronous:$icon" \
         -h "int:value:$percent" \
@@ -33,7 +33,6 @@ notify_osd() {
 }
 
 brightness() {
-    local current target
     case "${2:-}" in
         -u)
             percent=$(brightnessctl --exponent=2.718 -d gmux_backlight  set 5%+ | grep -oE '[0-9]+%')

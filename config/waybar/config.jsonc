@@ -15,15 +15,15 @@
         "clock"
     ],
     "modules-right": [
-        "custom/sep",
+        "custom/spacer",
         "network",
-        "custom/sep",
+        "custom/spacer",
         "pulseaudio",
-        "custom/sep",
+        "custom/spacer",
         "backlight",
-        "custom/sep",
+        "custom/spacer",
         "battery",
-        "custom/sep"
+        "custom/spacer"
     ],
 
     "dwl/tags": {
@@ -85,9 +85,6 @@
         "events": {
             "on-discharging-warning": "notify-send -u normal 'Low Battery'",
             "on-discharging-critical": "notify-send -u critical 'Very Low Battery'",
-            "on-charging-100": "notify-send -u normal 'Battery Full!'",
-            "on-discharging": "notify-send -u normal 'Power Switch' Discharging",
-            "on-charging": "notify-send -u normal 'Power Switch' Charging"
         },
         "format": "{icon}  {capacity:>3}%",
         "format-icons": {
@@ -100,5 +97,12 @@
         "format": "|",
         "align": 0.5,
         "tooltip": false
+    },
+
+    "custom/spacer": {
+        "format": " ",
+        "align": 0.5,
+        "tooltip": false
     }
+
 }

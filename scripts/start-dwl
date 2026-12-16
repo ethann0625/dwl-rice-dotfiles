@@ -11,8 +11,8 @@ swaybg -i "$WALLPAPER" -m fill &
 gammastep &
 mako &
 swayidle \
-    timeout 180 'hyprlock' \
-    timeout 185 'wlopm --off \*' \
+    timeout 300 'hyprlock' \
+    timeout 305 'wlopm --off \*' \
     resume 'wlopm --on \*' \
     before-sleep 'hyprlock' &
 

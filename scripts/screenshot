@@ -1,3 +1,8 @@
 #!/bin/sh
-grim -g "$(slurp)" - | wl-copy
-notify-send "Screenshot" "Copied Screenshot to clipboard" -i media-playback-stop
+geometry=$(slurp) || exit 0
+screenshot_pretty="$(date +%Y%m%d-%H%M%S).png"
+screenshot="/tmp/screenshot-$screenshot_pretty"
+
+grim -g "$geometry" "$screenshot" &&
+    wl-copy < "$screenshot" &&
+    notify-send "Screenshot" "Copied screenshot to clipboard: \n $screenshot" -i "$screenshot"
