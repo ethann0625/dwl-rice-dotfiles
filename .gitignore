@@ -5,7 +5,6 @@ config/*
 !config/yapf
 !config/foot
 !config/waybar
-!config/swhkd
 !config/wofi
 !config/mako
 !config/hypr
