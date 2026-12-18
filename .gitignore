@@ -9,3 +9,4 @@ config/*
 !config/wofi
 !config/mako
 !config/hypr
+!config/fastfetch
